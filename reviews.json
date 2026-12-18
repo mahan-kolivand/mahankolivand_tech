@@ -1,0 +1,24 @@
+[
+  {
+    "id": 2,
+    "title": "بررسی کامل گلکسی S26 الترا؛ ارزش خرید داره؟",
+    "category": "flagship",
+    "date_text": "دی ۱۴۰۵",
+    "description": "تست واقعی دوربین، باتری و نمایشگر بعد از یک هفته استفاده روزمره.",
+    "image": "https://example.com/s26.jpg",
+    "youtube": "https://youtube.com/@mahankolivand_tech",
+    "aparat": "https://www.aparat.com/mahankolivand_tech",
+    "featured": 1
+  },
+  {
+    "id": 1,
+    "title": "بهترین گوشی‌های ارزش خرید ۱۴۰۵؛ مقایسه واقعی دوربین و باتری",
+    "category": "midrange",
+    "date_text": "آذر ۱۴۰۵",
+    "description": "بررسی کامل دوربین، باتری و عملکرد روزمره جدیدترین گوشی‌های بازار.",
+    "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=1000&q=80",
+    "youtube": "https://youtube.com/@mahankolivand_tech",
+    "aparat": "https://www.aparat.com/mahankolivand_tech",
+    "featured": 0
+  }
+]
