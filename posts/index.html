@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>پست‌ها و ریلزها | ماهان تک</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="container">
+    <div class="glass nav-wrap">
+      <a href="/" class="brand"><span class="brand-dot"></span>ماهان تک</a>
+      <nav aria-label="منوی اصلی">
+        <ul>
+          <li><a href="/">خانه</a></li>
+          <li><a href="/news">اخبار</a></li>
+          <li><a href="/posts" class="active">پست‌ها</a></li>
+          <li><a href="/videos">ویدیوها</a></li>
+          <li><a href="/tutorials">آموزش‌ها</a></li>
+          <li><a href="/about">درباره من</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button id="theme-toggle" class="icon-btn" type="button">☀️ روشن</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero" style="padding-bottom: 10px;">
+      <span class="hero-badge">Instagram • Telegram</span>
+      <h1>آرشیو پست‌ها و ریلزها</h1>
+      <p>تمام پست‌های منتشرشده در شبکه‌های اجتماعی ماهان تک با آیدی @mahankolivand_tech.</p>
+    </section>
+
+    <div class="toolbar">
+      <input id="search-input" class="search-input" type="search" placeholder="جستجو در پست‌ها..." aria-label="جستجو در پست‌ها" />
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all" type="button">همه</button>
+        <button class="filter-btn" data-filter="reels" type="button">ریلز</button>
+        <button class="filter-btn" data-filter="tips" type="button">ترفند</button>
+      </div>
+    </div>
+
+    <section class="grid-3">
+      <article class="glass card" data-category="reels">
+        <div class="card-meta"><span class="pill">Instagram Reels</span><span class="tabular-nums">۲,۰۹۶ بازدید</span></div>
+        <h3>ترفند کاربردی برای سرعت بیشتر و تجربه بهتر با گوشی</h3>
+        <p>پست کوتاه و سریع اینستاگرام ماهان تک با نکات عملی که همین امروز می‌توانید استفاده کنید.</p>
+      </article>
+      <article class="glass card" data-category="tips">
+        <div class="card-meta"><span class="pill">Telegram</span><span class="tabular-nums">۱۴۰۵</span></div>
+        <h3>مقایسه کوتاه دوربین در نور شب</h3>
+        <p>تنظیمات پیشنهادی برای ثبت ویدیوها و عکس‌های شارپ‌تر بدون افت کیفیت.</p>
+      </article>
+    </section>
+    <p id="empty-state" style="display:none; text-align:center; padding:32px; color:var(--text-muted);">پستی با این فیلتر پیدا نشد.</p>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="social-links">
+        <a href="https://instagram.com/mahankolivand_tech" target="_blank" rel="noopener noreferrer">اینستاگرام</a>
+        <a href="https://www.youtube.com/@mahankolivand_tech" target="_blank" rel="noopener noreferrer">یوتیوب</a>
+        <a href="https://www.aparat.com/mahankolivand_tech" target="_blank" rel="noopener noreferrer">آپارات</a>
+        <a href="https://t.me/mahankolivand_tech" target="_blank" rel="noopener noreferrer">تلگرام</a>
+      </div>
+      © ۲۰۲۵–۲۰۲۶ ماهان تک (tech.mahankolivand.ir) — تمامی حقوق محفوظ است.
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

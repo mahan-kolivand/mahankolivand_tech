@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ویدیوها | ماهان تک</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="container">
+    <div class="glass nav-wrap">
+      <a href="/" class="brand"><span class="brand-dot"></span>ماهان تک</a>
+      <nav aria-label="منوی اصلی">
+        <ul>
+          <li><a href="/">خانه</a></li>
+          <li><a href="/news">اخبار</a></li>
+          <li><a href="/posts">پست‌ها</a></li>
+          <li><a href="/videos" class="active">ویدیوها</a></li>
+          <li><a href="/tutorials">آموزش‌ها</a></li>
+          <li><a href="/about">درباره من</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button id="theme-toggle" class="icon-btn" type="button">☀️ روشن</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero" style="padding-bottom: 10px;">
+      <span class="hero-badge">YouTube • Aparat</span>
+      <h1>ویدیوهای بررسی و تکنولوژی</h1>
+      <p>آرشیو ویدیوهای بلند و کوتاه بررسی موبایل، گجت‌ها و تجربه‌های واقعی در ماهان تک.</p>
+    </section>
+
+    <div class="toolbar">
+      <input id="search-input" class="search-input" type="search" placeholder="جستجو در ویدیوها..." aria-label="جستجو در ویدیوها" />
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all" type="button">همه</button>
+        <button class="filter-btn" data-filter="review" type="button">بررسی</button>
+        <button class="filter-btn" data-filter="compare" type="button">مقایسه</button>
+        <button class="filter-btn" data-filter="short" type="button">ویدیو کوتاه</button>
+      </div>
+    </div>
+
+    <section class="grid-3">
+      <article class="glass card" data-category="review">
+        <div class="card-meta"><span class="pill">بررسی تخصصی</span><span class="tabular-nums">YouTube</span></div>
+        <h3>بررسی کامل سامسونگ Galaxy S24 FE؛ ارزش خرید دارد؟</h3>
+        <p>تجربه واقعی کار با نمایشگر، دوربین و عملکرد باتری S24 FE در استفاده روزمره و ضبط ویدیوهای تکنولوژی.</p>
+        <div class="card-footer">
+          <span class="card-meta tabular-nums">زمان: ۱۲:۳۰</span>
+          <a href="https://www.youtube.com/@mahankolivand_tech" target="_blank" rel="noopener noreferrer" class="pill">تماشا</a>
+        </div>
+      </article>
+      <article class="glass card" data-category="compare">
+        <div class="card-meta"><span class="pill">مقایسه</span><span class="tabular-nums">Aparat</span></div>
+        <h3>مقایسه عملکرد دوربین در نور روز و شب</h3>
+        <p>بررسی جزئیات، رنگ‌ها و پایداری تصویربرداری برای انتخاب بهتر در فیلم‌برداری با موبایل.</p>
+        <div class="card-footer">
+          <span class="card-meta tabular-nums">زمان: ۰۸:۴۵</span>
+          <a href="https://www.aparat.com/mahankolivand_tech" target="_blank" rel="noopener noreferrer" class="pill">تماشا</a>
+        </div>
+      </article>
+      <article class="glass card" data-category="short">
+        <div class="card-meta"><span class="pill">ویدیو کوتاه</span><span class="tabular-nums">YouTube Shorts</span></div>
+        <h3>۳ نکته سریع برای ضبط ویدیوی باکیفیت‌تر با گوشی</h3>
+        <p>تنظیمات ساده نور، فوکوس و صدای بدون نویز قبل از شروع ضبط ویدیو.</p>
+        <div class="card-footer">
+          <span class="card-meta tabular-nums">زمان: ۰۱:۰۰</span>
+          <a href="https://www.youtube.com/@mahankolivand_tech" target="_blank" rel="noopener noreferrer" class="pill">تماشا</a>
+        </div>
+      </article>
+    </section>
+    <p id="empty-state" style="display:none; text-align:center; padding:32px; color:var(--text-muted);">ویدیویی با این فیلتر پیدا نشد.</p>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="social-links">
+        <a href="https://instagram.com/mahankolivand_tech" target="_blank" rel="noopener noreferrer">اینستاگرام</a>
+        <a href="https://www.youtube.com/@mahankolivand_tech" target="_blank" rel="noopener noreferrer">یوتیوب</a>
+        <a href="https://www.aparat.com/mahankolivand_tech" target="_blank" rel="noopener noreferrer">آپارات</a>
+        <a href="https://t.me/mahankolivand_tech" target="_blank" rel="noopener noreferrer">تلگرام</a>
+      </div>
+      © ۲۰۲۵–۲۰۲۶ ماهان تک (tech.mahankolivand.ir) — تمامی حقوق محفوظ است.
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
